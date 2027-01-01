@@ -48,9 +48,9 @@ tests = [
   "numpy<2.5",
   "pytest-cov==7.1.0",
   "pytest-pyvista[vtksz]",
-  "pytest-xdist==3.8.0",
+  "pytest-xdist==3.9.0",
   "pytest>=7.0.0",
-  "pytest_mock<3.17",
+  "pytest_mock<3.18",
   "pyvista[jupyter]>=0.37",
 ]
 
